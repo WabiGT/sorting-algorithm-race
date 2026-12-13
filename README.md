@@ -1,6 +1,6 @@
 # Sorting Algorithm Race Visualizer
 
-**Demo Video:** [Watch the Demo Video Here](PASTE_YOUR_VIDEO_LINK_HERE)
+**Demo Video:** [Watch the Demo Video Here](https://drive.google.com/file/d/1U58ASsK9eqPct4cCshqwarwsZUvgVGp9/view?usp=sharing)
 
 ## Description
 This is an interactive Python app built with Gradio and Matplotlib that lets you watch **Bubble Sort** and **Insertion Sort** race side-by-side on the exact same list of numbers. Instead of just printing text in the console, it turns every comparison and swap into a visual frame you can scrub through to see how each algorithm works.
@@ -14,7 +14,8 @@ This is an interactive Python app built with Gradio and Matplotlib that lets you
 ## How to Run Locally
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/WabiGT/sorting-algorithm-race.git
+   
    cd sorting-algorithm-race
    ```
 2. Install the required libraries:
